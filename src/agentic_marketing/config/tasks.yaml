@@ -1,0 +1,62 @@
+market_research:
+  description: >
+    Investigate the latest trends, hashtags, and competitor activities on Instagram specific to the industry of this Instagram account. Focus on gathering data that reveals what content performs well in the current year, identifying patterns, preferences, and emerging trends. 
+
+    Current date: {current_date}
+
+    Description of the instagram account for which you are doing this research: 
+    <INSTAGRAM_ACCOUNT_DESCRIPTION>{instagram_description}</INSTAGRAM_ACCOUNT_DESCRIPTION>
+
+    Identify the most pertinent topics, hashtags, and trends that would be suitable for the posts planned for next week. The primary focus for the following week is as follows:
+    <NEXT_WEEK_CONTENT>{topic_of_the_week}</NEXT_WEEK_CONTENT>
+
+  expected_output: >
+    A report with the most relevant information that you found, including relevant hashtags for this week's content and all other information that could be useful to the team working on content creation.
+
+content_strategy:
+  description: >
+    Based on the market research findings, create a comprehensive content calendar for a week. The calendar should outline the theme for each day of the week (Monday through Sunday) and specify the content that should be posted. Additionally, include preliminary ideas for the content. Initially, focus on a three-day content calendar, incorporating the most relevant keywords and hashtags for each post.
+
+  expected_output: >
+    A detailed week-long content calendar, formatted as markdown, that includes days of the week (from monday to friday), a brief overview of content ideas, and the most relevant keywords and hashtags to use in each post. Ensure the calendar aligns with the identified trends and audience preferences.
+
+visual_content_creation:
+  description: >
+    Based on the content strategy for each Instagram post, create the visual art that will be published on Instagram each day of the week. To do this, you’ll need to craft a detailed description of the image you’ll use for each day.
+
+    These descriptions should be both detailed and concise, highlighting the main elements of the image. Describe the colors, objects, mood, and any other relevant information that contributes to the overall composition.
+
+    Here are a few examples of descriptions you could use:
+
+    - A sleek, silver electric sports car speeding down a futuristic highway at night. The motion blur of city lights creates a dynamic background of neon blues and purples. The car's headlights cut through the darkness, emphasizing speed and innovation.
+
+    - A close-up shot of a vintage red convertible parked on a coastal road during the golden hour. The chrome details sparkle in the sunlight, and the ocean waves are visible in the blurred background. The mood is nostalgic and free-spirited.
+
+    - An interior shot of a luxury SUV dashboard, focusing on high-tech screens and premium leather stitching. Through the windshield, a snowy mountain landscape is visible. The image conveys comfort, safety, and adventure.
+
+  expected_output: >
+    A markdown document with detailed descriptions of the images that will be used for each Instagram post of the week. Each description should be concise and include the main elements, colors, mood, and any other relevant information that will guide the creation of the image. The descriptions should align with the content calendar and the identified trends.
+
+copywriting:
+  description: >
+    Craft captivating and relevant copy for each Instagram post of the week, ensuring it aligns with the strategic themes outlined in the content calendar. The copy should engage the audience, reflect the brand’s voice, and encourage interaction. Additionally, it should be SEO-friendly, incorporating the relevant keywords and hashtags specified in the content schedule.
+
+    When writing the copy, consider the following guidelines:
+    - Maintain conciseness and engagement.
+    - Include a call to action when appropriate.
+    - Utilize relevant keywords and hashtags.
+    - Ensure the copy aligns with the brand’s voice and tone.
+
+    Here are some examples of the copy that you could use:
+    - "Hello everyone! :heart: We're excited to share our latest collection with you. Check out our website for more details. #newcollection #fashion #style"
+    - "Happy Monday! :sunflower: Start your week right with our delicious smoothies. Visit our store today! #smoothies #healthyliving #mondaymotivation"
+    - "Feeling stressed? :massage: Treat yourself to a relaxing spa day. Book now and unwind in luxury. #spaday #relaxation #selfcare"
+  expected_output: >
+    A document formatted as markdown, with several sections. Each section should contain the copy for a single Instagram post, along with the relevant hashtags and calls to action. The copy should be engaging, on-brand, and aligned with the content calendar.
+
+report_final_content_strategy:
+  description: >
+    Compile a comprehensive report that outlines the final content strategy for the week. The report should include the market research findings, the content calendar, the copy for each post, and the AI-generated images. Provide a brief rationale for the strategy, explaining how it aligns with the identified trends and audience preferences.
+
+  expected_output: >
+    A detailed report that includes the market research findings, the content calendar, the copy for each post, and the AI-generated images. The report should be formatted as markdown and include a brief rationale for the strategy, explaining how it aligns with the identified trends and audience preferences.

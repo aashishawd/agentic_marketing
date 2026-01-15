@@ -1,6 +1,6 @@
 # Agentic Marketing
 
-Welcome to the Agentic Marketing project, powered by [crewAI](https://crewai.com). This template simplifies the setup of a multi-agent AI system, leveraging crewAI’s robust and adaptable framework. Our goal is to enhance collaboration among your agents on complex tasks, thereby maximizing their collective intelligence and capabilities.
+Welcome to the Agentic Marketing project, powered by [crewAI](https://crewai.com). This template simplifies the setup of a multi-agent AI system, leveraging crewAI’s robust and adaptable framework. Goal is to enhance collaboration among your agents on complex tasks, thereby maximizing their collective intelligence and capabilities.
 
 ## Installation
 
